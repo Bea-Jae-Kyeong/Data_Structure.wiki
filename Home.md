@@ -110,20 +110,25 @@ main 함수내에
 ### 배열 초기화 방법
 
 `int a[21];`
+
 `int b[21][21];`
 
+
 `fill(a,a+21,0);`
+
 `for(int i=0;i<21;i++)`
+
    `fill(b[i], b[i]+21,0);`
 
 * vector는 배열과 달리 크기를 자유자재로 조절할 수 있다.
 
 ### vector 원소 순환하는 법
 
-`for(int e:v1)
-cout<< e << ' ';`
+`for(int e:v1)`
 
-for (auto c:s)'
+`cout<< e << ' ';`
+
+`for (auto c:s)`
 
 * 배열은 전역변수 처리시 자동으로 0으로 초기화된다.
 
