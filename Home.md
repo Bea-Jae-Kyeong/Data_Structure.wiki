@@ -1,0 +1,64 @@
+Welcome to the Data_Structure wiki!
+# 바킹독의 실전 알고리즘 유튜브를 통해 공부하고 학습한 내용을 정리하는 곳으로 사용합니다.
+[바킹독](https://blog.encrypted.gg/921)
+
+1. 0x00
+#include <bits/stdc++.h>는 기타 STL을 대부분 사용할 수 있는 종합 도서관이다.
+단, visual studio 17에서 사용할때는 해당 파일이 없다고 나온다.
+
+2. 0x01
+시간복잡도, 공간복잡도
+공간복잡도는 512MB=1.2억개의 int이므로 1.2억개의 int 연산까지만 가능하다고 간주하고 프로그래밍하자.
+char 1 byte=8 bit.
+논리회로에서 배웠듯 맨 앞은 -2^7이므로 맨 앞 비트가 1인 10000000 은 -128이 된다. (127+1=-128)
+unsigned는 양수값만을 말하므로 unsigned char는 0~256, char는 -127~128
+
+80번째 피보나치 수열등의 문제는 int 대신 long long을 사용.
+Integer overflow를 주의하자.
+실수는 float보다 double을 사용해서 코딩하자
+
+3. 0x02
+구조체는 원본에서 복사본으로 함수에서 사용되므로 원본값에 영향을 끼치지 않는다.
+
+swap 함수 구현시 인자 값 a와 b는 
+int swap(int *a, int *b){
+int temp;
+temp=*a;
+*a=*b;
+*b=temp;
+}
+
+이렇게 구현해야 한다.
+포인터 표기가 번거로우면
+
+int swap(int &a, int &b){
+int temp;
+temp=a;
+a=b;
+b=temp;
+}
+이렇게 주소값을 받아오면 원본처럼 사용가능하다.
+
+STL-vector
+vector<int> v(100); 
+v[20]=10;
+v[60]=-4;
+이렇게 배열처럼 사용한다.
+vector 또한 구조체처럼 원본값을 복사해서 함수 인자로 넘기므로, vector<int>& v1 이렇게 주소를 넘겨야 O(N)연산을 O(1)로 단축시킬 수 있다.
+
+c++에서 string 사용시 공백 포함 문자열을 입력값으로 받을 때 공백 앞 문자열만 입력되는 경우가 발생하므로
+string s;
+getline(cin, s);
+cout<< s;로 getline 함수를 사용하자.
+
+main 함수내에
+ios::sync_with_stdio(0);
+cin.tie(0);
+를 넣어야 실행했을때 time out 에러가 발생하지 않는다.
+
+**앞으로 프로그래밍할때 endl 쓰지 말기**
+개행문자 \n을 쓰도록 하자.
+
+4. 0x03
+배열
+배열의 성질
