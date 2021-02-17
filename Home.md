@@ -162,12 +162,12 @@ main 함수내에
 
 원소 추가/제거가 잦을 때 연결리스트가 유용하다.
 
-`struct NODE{
+`struct NODE{`
 
-struct NODE *prev, *next;
+`struct NODE *prev, *next;`
 
-int data;
+`int data;`
 
-}`
+`}`
 
 
