@@ -71,9 +71,9 @@ STL-vector
 
 이렇게 배열처럼 사용한다.
 
-vector 또한 구조체처럼 원본값을 복사해서 함수 인자로 넘기므로, vector<int>& v1 이렇게 주소를 넘겨야 O(N)연산을 O(1)로 단축시킬 수 있다.
+vector 또한 구조체처럼 원본값을 복사해서 함수 인자로 넘기므로, `vector<int>& v1` 이렇게 주소를 넘겨야 O(N)연산을 O(1)로 단축시킬 수 있다.
 
-vector <pair<int, int>> v1; v1[1][2]이렇게 사용
+`vector <pair<int, int>> v1; v1[1][2]`이렇게 사용
 
 v1.first v2.second
 
