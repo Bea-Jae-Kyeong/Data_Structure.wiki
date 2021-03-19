@@ -173,4 +173,14 @@ main 함수내에
 
 `}`
 
+Priority Queue
 
+우선순위 큐
+
+높은 순으로 정렬하기 때문에 `priority_queue<int> pq;`
+
+낮은 순은 `priority_queue<int, vector<int>,greater<int>> pq;`
+
+Queue는 push_back, pop, empty, front
+
+Stack은 push, pop, top, empty 
