@@ -73,6 +73,9 @@ STL-vector
 
 vector 또한 구조체처럼 원본값을 복사해서 함수 인자로 넘기므로, vector<int>& v1 이렇게 주소를 넘겨야 O(N)연산을 O(1)로 단축시킬 수 있다.
 
+vector <pair<int, int>> v1; v1[1][2]이렇게 사용
+
+v1.first v2.second
 
 
 c++에서 string 사용시 공백 포함 문자열을 입력값으로 받을 때 공백 앞 문자열만 입력되는 경우가 발생하므로
