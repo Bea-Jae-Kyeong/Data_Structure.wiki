@@ -180,6 +180,7 @@ Priority Queue
 높은 순으로 정렬하기 때문에 `priority_queue<int> pq;`
 
 낮은 순은 `priority_queue<int, vector<int>,greater<int>> pq;`
+`(pq1.begin(),pq1.end());` 대입 
 
 Queue는 push_back, pop, empty, front
 
