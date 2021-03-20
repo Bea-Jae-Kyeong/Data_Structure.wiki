@@ -185,3 +185,6 @@ Priority Queue
 Queue는 push_back, pop, empty, front
 
 Stack은 push, pop, top, empty 
+
+
+`while(next_permutation(array, array+5))` 는 array의 모든 경우의 수 체크 해줌 (Brute force)
